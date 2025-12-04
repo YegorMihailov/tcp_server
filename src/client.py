@@ -1,6 +1,15 @@
 import socket
 
 def send_http_request(path='/', method='GET', host='localhost', port=8000):
+    """
+    Send http request
+
+    Args:
+        path (str): URL path for HTTP request
+        method (str): HTTP method to use
+        host (str): Server hostname
+        port (int): Server port number
+    """
     try:
         client_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
         client_socket.settimeout(5)
